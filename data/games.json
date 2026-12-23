@@ -7044,6 +7044,34 @@
     "raw_image_url": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_1.5/c_scale,w_1300/ncom/software/switch/70010000066362/e39e60f2c0aa7efbcaa00321cb5683e4cc84a392172d0beae8e7584688319a47"
   },
   {
+    "name": "Grand Theft Auto V (GTA 5)",
+    "game_id": "",
+    "is_viet_hoa": true,
+    "image_url": "https://raw.githubusercontent.com/uongsuadaubung/switch-games-data/main/images/grand_theft_auto_v_gta_5.jpg",
+    "size": "15.5 GB",
+    "genres": [
+      "Phiêu lưu",
+      "Hành động"
+    ],
+    "review_url": "https://www.youtube.com/watch?v=_UB5hpk0iqg",
+    "links": [
+      {
+        "label": "Bộ link cài",
+        "file_name": "thuy linh ne.txt",
+        "url": "https://drive.google.com/file/d/1Ofni7dLNJq27CsKFbC7_uGd04ljPNELO/view?usp=share_link"
+      },
+      {
+        "label": "PHẢI XEM MỚI CHƠI ĐƯỢC",
+        "file_name": "PHẢI XEM MỚI CHƠI ĐƯỢC.txt",
+        "url": "https://drive.google.com/file/d/1sZstBC_oCXb6EsWwncJBBJsxJFp-8Tis/view?usp=drive_link"
+      }
+    ],
+    "required_firmware": "23.0.1",
+    "raw_image_url": "https://phongvu.vn/cong-nghe/wp-content/uploads/2025/09/Dang-ki-tai-khoan-qua-Battlenet-15.jpg",
+    "is_new": true,
+    "added_at": "2026-12-23T03:48:03.712Z"
+  },
+  {
     "name": "Graveyard Keeper",
     "game_id": "0100B6800B5C8000",
     "is_viet_hoa": true,
@@ -13132,6 +13160,33 @@
     ],
     "required_firmware": "22.5.0",
     "raw_image_url": "https://file.hstatic.net/1000190106/article/2_9ad4b5c59366498d90b3b57b4a04f26c.jpeg"
+  },
+  {
+    "name": "PES 6 VIỆT NAM",
+    "game_id": "",
+    "is_viet_hoa": true,
+    "image_url": "https://raw.githubusercontent.com/uongsuadaubung/switch-games-data/main/images/pes_6_việt_nam.jpg",
+    "size": "1.41 GB",
+    "genres": [
+      "Thể thao"
+    ],
+    "review_url": "https://www.youtube.com/watch?v=be8rbuMGgYQ",
+    "links": [
+      {
+        "label": "Bộ cài",
+        "file_name": "bong da tui tho.rar",
+        "url": "https://drive.google.com/file/d/1nlCjtTqevQPA6m0pHjdIHggpoeUNebwY/view?usp=share_link"
+      },
+      {
+        "label": "PHẢI XEM MỚI CHƠI ĐƯỢC",
+        "file_name": "PHẢI XEM MỚI CHƠI ĐƯỢC.txt",
+        "url": "https://drive.google.com/file/d/19yPDjXOrqRSIBDMsT7f80fPXgxqys6K3/view?usp=share_link"
+      }
+    ],
+    "required_firmware": "23.0.1",
+    "raw_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1o_6yCM3NsQhSY3n7nmyfa_qz5REXTjvvcxS9C7ajew9-IYAv51f67Rg&s=10",
+    "is_new": true,
+    "added_at": "2026-12-23T03:48:03.712Z"
   },
   {
     "name": "Phoenix Wright Ace Attorney Trilogy",
