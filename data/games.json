@@ -4736,6 +4736,29 @@
     "raw_image_url": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_1.5/c_scale,w_1300/ncom/software/switch/70010000003093/c4511746619271b56f610ee1fdfb18a75a79d27cd28885737edb4fec970045cf"
   },
   {
+    "name": "Donkey Kong Bananza",
+    "game_id": "",
+    "is_viet_hoa": false,
+    "image_url": "https://raw.githubusercontent.com/uongsuadaubung/switch-games-data/main/images/donkey_kong_bananza.jpg",
+    "size": "9.85 GB",
+    "genres": [
+      "Phiêu lưu",
+      "Đi cảnh"
+    ],
+    "review_url": "https://www.youtube.com/watch?v=fMx2XNyAq4E",
+    "links": [
+      {
+        "label": "Link tải kèm hướng dẫn",
+        "file_name": "PHẢI XEM MỚI CÀI ĐƯỢC.txt",
+        "url": "https://drive.google.com/file/d/1-zsM1C9jvOmNRLjpkBU1L7mWqW0KecgL/view?usp=share_link"
+      }
+    ],
+    "required_firmware": "23.0.1",
+    "raw_image_url": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch2/70010000096809/3c8219fbdcd3bdd0ebd6239cf32c651fe10f2157aa7730fcc6a7d96cd27460e5",
+    "is_new": true,
+    "added_at": "2026-12-31T04:00:10.908Z"
+  },
+  {
     "name": "Donkey Kong Country Returns HD",
     "game_id": "01009D901BC56000",
     "is_viet_hoa": false,
@@ -13095,6 +13118,33 @@
     "raw_image_url": "https://img-eshop.cdn.nintendo.net/i/da60fce87c0f406ce617b9f0e39af7858eea0a05f592f749b141b8b38799d6f0.jpg"
   },
   {
+    "name": "Persona 3 Reload",
+    "game_id": "",
+    "is_viet_hoa": true,
+    "image_url": "https://raw.githubusercontent.com/uongsuadaubung/switch-games-data/main/images/persona_3_reload.jpg",
+    "size": "21.9 GB",
+    "genres": [
+      "Nhập vai"
+    ],
+    "review_url": "https://www.youtube.com/watch?v=1crB0UEDMMg",
+    "links": [
+      {
+        "label": "Link tải kèm hướng dẫn",
+        "file_name": "PHẢI XEM.txt",
+        "url": "https://drive.google.com/file/d/10ullAy3hzNwi0fiNmta1MvLtpk2_yS9Z/view?usp=share_link"
+      },
+      {
+        "label": "Việt hóa được port bởi Phước Dưỡng",
+        "file_name": "yeu tieng viet.rar",
+        "url": "https://drive.google.com/file/d/1eHnv3eTA-sh2SGCQv-VILmtNJwaxv5gr/view?usp=share_link"
+      }
+    ],
+    "required_firmware": "23.0.1",
+    "raw_image_url": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch2/70010000100149/b755e5038e7fb59e09abe48fd4db575a346ceea53c4d146d7bb6e32b0fea3c0d",
+    "is_new": true,
+    "added_at": "2026-12-31T04:00:10.908Z"
+  },
+  {
     "name": "Persona 5 Royal",
     "game_id": "01004B10157F2000",
     "is_viet_hoa": true,
@@ -13569,6 +13619,28 @@
     "raw_image_url": "https://fs-prod-cdn.nintendo-europe.com/media/images/10_share_images/games_15/nintendo_switch_4/H2x1_NSwitch_PokemonLetsGoPikachu_enGB_image1600w.jpg"
   },
   {
+    "name": "Pokemon Pokopia",
+    "game_id": "",
+    "is_viet_hoa": true,
+    "image_url": "https://raw.githubusercontent.com/uongsuadaubung/switch-games-data/main/images/pokemon_pokopia.jpg",
+    "size": "10.6 GB",
+    "genres": [
+      "Mô phỏng"
+    ],
+    "review_url": "https://www.youtube.com/watch?v=7ciV3F6qMQ4",
+    "links": [
+      {
+        "label": "Link tải kèm hướng dẫn",
+        "file_name": "PHẢI XEM MỚI CÀI ĐƯỢC.txt",
+        "url": "https://drive.google.com/file/d/1J2jgV-BDS01eScG7PKTK5BXp6lw6rfEY/view?usp=share_link"
+      }
+    ],
+    "required_firmware": "23.0.1",
+    "raw_image_url": "https://www.nintendo.com/sg/games/switch2/aab5a/img/hero.jpg",
+    "is_new": true,
+    "added_at": "2026-12-31T04:00:10.908Z"
+  },
+  {
     "name": "Pokemon Scarlet",
     "game_id": "0100A3D008C5C000",
     "is_viet_hoa": false,
@@ -13904,6 +13976,28 @@
     ],
     "required_firmware": "17.0.0",
     "raw_image_url": "https://img-eshop.cdn.nintendo.net/i/10236b78a5fbf0fd0cc5895c2a68b37776b5ecf6004016c001764c6a671e240b.jpg?w=1000"
+  },
+  {
+    "name": "PUKEY GODDESS SHOT TRICK",
+    "game_id": "",
+    "is_viet_hoa": true,
+    "image_url": "https://raw.githubusercontent.com/uongsuadaubung/switch-games-data/main/images/pukey_goddess_shot_trick.jpg",
+    "size": "481 MB",
+    "genres": [
+      "Phiêu lưu"
+    ],
+    "review_url": "https://www.youtube.com/watch?v=MtdbK1Vl16s",
+    "links": [
+      {
+        "label": "Link tải kèm hướng dẫn",
+        "file_name": "than mac oi.rar",
+        "url": "https://drive.google.com/file/d/16BA3GqrZymSCOPOHgLYjnWXf8uiira7G/view?usp=drive_link"
+      }
+    ],
+    "required_firmware": "23.0.1",
+    "raw_image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRx4Ej2XN28eL9_MbWPo8aZLBY9lCSNNsjjNI4xi-0sxZSf0x14Y3YvOPM&s=10",
+    "is_new": true,
+    "added_at": "2026-12-31T04:00:10.908Z"
   },
   {
     "name": "Punch Club 2: Fast Forward",
